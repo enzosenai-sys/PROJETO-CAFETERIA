@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafeteria Seduc - Turma A</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ===== ESTILO ESPECÍFICO PARA O MENU ===== */
+    .menu-cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin-top: 40px;
+    }
+
+    .menu-card {
+      background-color: #1a1a1a;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+      width: 250px;
+      transition: transform 0.3s;
+      text-align: center;
+    }
+
+    .menu-card:hover {
+      transform: scale(1.05);
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .menu-card h3 {
+      color: #ffb300;
+      margin: 15px 0 10px 0;
+    }
+
+    .menu-card p {
+      color: #d9d9d9;
+      padding: 0 15px 10px 15px;
+      font-size: 0.95rem;
+    }
+
+    .menu-card .price {
+      color: #ffd54f;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .menu-card .btn-card {
+      display: inline-block;
+      margin-bottom: 15px;
+      background-color: #ffb300;
+      color: #1a1a1a;
+      padding: 8px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .menu-card .btn-card:hover {
+      background-color: #ffd54f;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 768px) {
+      .menu-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="header">
+    <div class="container header-content">
+      <a href="#" class="logo">
+        <img src="img/logo.png" alt="Logo da Cafeteria Seduc">
+      </a>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">Sobre</a>
+        <a href="#menu">Menu</a>
+        <a href="#review">Avaliações</a>
+        <a href="#address">Endereço</a>
+      </nav>
+
+      <div class="icons">
+        <img src="img/search-50.png" alt="Buscar">
+        <img src="img/car_green.png" alt="Carrinho">
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HOME ===== -->
+  <section id="home" class="home">
+    <div class="container home-content">
+      <h1>O Melhor Café da Região</h1>
+      <p>Experimente o sabor autêntico do café fresco e feito com paixão.  
+         Venha conhecer nossa cafeteria e descubra o prazer de uma boa xícara.</p>
+      <a href="#menu" class="btn">Ver Nosso Menu</a>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE NÓS ===== -->
+  <section id="about" class="about">
+    <div class="container about-content">
+      <div class="about-image">
+        <img src="img/aboutimg.jpg" alt="Sobre Nós">
+      </div>
+      <div class="about-text">
+        <h2>Sobre <span>Nós</span></h2>
+        <p>Nossa missão é oferecer uma experiência única em cada gole.  
+        Trabalhamos com grãos selecionados, vindos das melhores plantações do mundo.</p>
+        <p>Da torra ao preparo, cada etapa é feita com carinho e dedicação — porque café é mais que bebida, é um momento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu" class="about">
+    <div class="container about-content">
+      <div class="about-text">
+        <h2>Nosso <span>Menu</span></h2>
+        <p>Escolha entre nossas opções de cafés especiais, preparados com todo carinho:</p>
+
+        <div class="menu-cards">
+          <!-- Card 1 -->
+          <div class="menu-card">
+            <img src="img/pngtree-espresso-cup-with-a-rich-dark-coffee-shot-png-image_12511778.png" alt="Espresso">
+            <h3>Espresso</h3>
+            <p>Café puro, intenso e encorpado.</p>
+            <div class="price">R$ 6,00</div>
+            <a href="#" class="btn-card">Adicionar</a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="menu-card">
+            <img src="img/pngtree-americano-coffee-beans-transparent-white-background-png-image_6698453.png" alt="Americano">
+            <h3>Americano</h3>
+            <p>Espresso diluído com água quente, leve e saboroso.</p>
+            <div class="price">R$ 7,00</div>
+            <a href="#" class="btn-card">Adicionar</a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="menu-card">
+            <img src="img/pngtree-coffee-cappuccino-illustration-png-image_9097301.png" alt="Cappuccino">
+            <h3>Cappuccino</h3>a
+            <p>Mistura de café, leite vaporizado e espuma cremosa.</p>
+            <div class="price">R$ 12,00</div>
+            <a href="#" class="btn-card">Adicionar</a>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="menu-card">
+            <img src="img/pngtree-delicious-cappuccino-coffee-cup-with-frothy-latte-art-and-scattered-roasted-png-image_14844699.png" alt="Latte">
+            <h3>Latte</h3>
+            <p>Espresso com leite cremoso e toque de aroma.</p>
+            <div class="price">R$ 11,00</div>
+            <a href="#" class="btn-card">Adicionar</a>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="menu-card">
+            <img src="img/pngtree-cafe-mocha-one-restaurant-table-booking-images-png-image_12838935.png" alt="Mocha">
+            <h3>Mocha</h3>
+            <p>Café com chocolate e leite, perfeito para quem ama doce.</p>
+            <div class="price">R$ 13,00</div>
+            <a href="#" class="btn-card">Adicionar</a>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="menu-card">
+            <img src="img/pngtree-iced-coffee-in-takeaway-cup-with-straw-isolated-on-transparent-background-png-image_21142902.png" alt="Café Gelado">
+            <h3>Café Gelado</h3>
+            <p>Espresso servido com gelo e sabor refrescante.</p>
+            <div class="price">R$ 10,00</div>
+            <a href="#" class="btn-card">Adicionar</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="footer">
+    <p>&copy; 2025 Cafeteria Seduc — Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
